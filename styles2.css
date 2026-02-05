@@ -1,0 +1,93 @@
+/* ===== LOGROS ===== */
+
+.logro {
+    margin-bottom: 60px;
+}
+
+/* LOGRO IMAGEN GRANDE */
+.logro-full {
+    text-align: center;
+    margin: 70px 0;
+}
+
+.logro-full img {
+    width: 100%;
+    max-width: 900px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 6px solid #6b3f1d;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    margin-bottom: 25px;
+}
+
+.logro-full p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* DOS IMÁGENES */
+.logro-double {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.logro-double .image img {
+    width: 100%;
+    max-width: 420px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid #6b3f1d;
+}
+
+.logro-double p {
+    width: 100%;
+    max-width: 900px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .logro-full img {
+        height: 300px;
+    }
+
+    .logro-double .image img {
+        height: 240px;
+    }
+}
+
+.logro-double {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* dos columnas iguales */
+    gap: 40px;
+    margin-top: 70px;
+    text-align: center;
+}
+
+/* contenedor de imagen */
+.logro-double .image {
+    width: 100%;
+}
+
+/* imagen ANCHA */
+.logro-double .image img {
+    width: 100%;
+    height: 360px;               /* más ALTURA */
+    object-fit: cover;
+    border-radius: 20px;
+    border: 6px solid #6b3f1d;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+}
+
+/* texto debajo ocupando todo el ancho */
+.logro-double p {
+    grid-column: 1 / -1;
+    max-width: 1000px;
+    margin: 30px auto 0;
+}
